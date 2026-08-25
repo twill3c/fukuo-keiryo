@@ -1,0 +1,2601 @@
+{
+  "meta": {
+    "source": "青空文庫 card1864 福翁自伝",
+    "pins": [
+      {
+        "id": "card1864",
+        "url": "https://www.aozora.gr.jp/cards/000296/card1864.html",
+        "sha256": "5435b294b6061aa5f72f430d24d86f88aed3d5ad946ee1e871a7bc19109e56d9",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text1864",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/1864_ruby_61551.zip",
+        "sha256": "95e83c5327f1d964ea181a0584e2829fc3662a52ddf4ec7691e81abf56f04dd7",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml1864",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/1864_61590.html",
+        "sha256": "bae2aa6dd26942a96688733ef5218b1b046e9aa0c81d7673972dd99eb01cd057",
+        "fetched_at": "2026-08-26"
+      }
+    ],
+    "body_chars": 210575,
+    "preface_chars": 530,
+    "chapters": 15,
+    "sections": 241,
+    "sentences": 3251,
+    "gaiji": 30,
+    "notes": 375
+  },
+  "sections": [
+    {
+      "part": "preface",
+      "start": 1,
+      "end": 530,
+      "n_sentences": 5,
+      "nchar": 530
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "幼少の時",
+      "title": "幼少の時",
+      "start": 535,
+      "end": 872,
+      "n_sentences": 9,
+      "nchar": 338
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "兄弟五人中津の風に合わず",
+      "start": 885,
+      "end": 1305,
+      "n_sentences": 9,
+      "nchar": 421
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "儒教主義の教育",
+      "start": 1313,
+      "end": 2356,
+      "n_sentences": 18,
+      "nchar": 1044
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "厳ならずして家風正し",
+      "start": 2367,
+      "end": 3157,
+      "n_sentences": 17,
+      "nchar": 791
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "成長の上、坊主にする",
+      "start": 3168,
+      "end": 3865,
+      "n_sentences": 10,
+      "nchar": 698
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "門閥制度は親の敵",
+      "start": 3874,
+      "end": 4056,
+      "n_sentences": 4,
+      "nchar": 183
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "年十四、五歳にして始めて読書に志す",
+      "start": 4074,
+      "end": 4752,
+      "n_sentences": 17,
+      "nchar": 679
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "左伝通読十一偏",
+      "start": 4760,
+      "end": 5619,
+      "n_sentences": 13,
+      "nchar": 860
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "手端器用なり",
+      "start": 5626,
+      "end": 6207,
+      "n_sentences": 11,
+      "nchar": 582
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "鋸鑢に驚く",
+      "start": 6213,
+      "end": 6851,
+      "n_sentences": 8,
+      "nchar": 639
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "青天白日に徳利",
+      "start": 6859,
+      "end": 7918,
+      "n_sentences": 24,
+      "nchar": 1060
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "兄弟問答",
+      "start": 7923,
+      "end": 8978,
+      "n_sentences": 19,
+      "nchar": 1056
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "乞食の虱をとる",
+      "start": 8986,
+      "end": 9443,
+      "n_sentences": 8,
+      "nchar": 458
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "反故を踏みお札を踏む",
+      "start": 9454,
+      "end": 10039,
+      "n_sentences": 7,
+      "nchar": 586
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "稲荷様の神体を見る",
+      "start": 10049,
+      "end": 10808,
+      "n_sentences": 10,
+      "nchar": 760
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "門閥の不平",
+      "start": 10814,
+      "end": 11219,
+      "n_sentences": 7,
+      "nchar": 406
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "下執事の文字に叱かられる",
+      "start": 11232,
+      "end": 11697,
+      "n_sentences": 10,
+      "nchar": 466
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "幼少の時",
+      "title": "喜怒色に顕わさず",
+      "start": 11706,
+      "end": 12612,
+      "n_sentences": 17,
+      "nchar": 907
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "長崎遊学",
+      "title": "長崎遊学",
+      "start": 12617,
+      "end": 13517,
+      "n_sentences": 15,
+      "nchar": 901
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "活動の始まり",
+      "start": 13524,
+      "end": 15140,
+      "n_sentences": 33,
+      "nchar": 1617
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "長崎に居ること難し",
+      "start": 15150,
+      "end": 16479,
+      "n_sentences": 9,
+      "nchar": 1330
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "江戸行を志す",
+      "start": 16486,
+      "end": 17190,
+      "n_sentences": 10,
+      "nchar": 705
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "諫早にて鉄屋と別る",
+      "start": 17200,
+      "end": 18339,
+      "n_sentences": 22,
+      "nchar": 1140
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "贋手紙を作る",
+      "start": 18346,
+      "end": 19012,
+      "n_sentences": 14,
+      "nchar": 667
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "馬関の渡海",
+      "start": 19018,
+      "end": 19355,
+      "n_sentences": 7,
+      "nchar": 338
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "馬関より乗船",
+      "start": 19362,
+      "end": 19870,
+      "n_sentences": 17,
+      "nchar": 509
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "明石より上陸",
+      "start": 19877,
+      "end": 21182,
+      "n_sentences": 29,
+      "nchar": 1306
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "大阪着",
+      "start": 21186,
+      "end": 21911,
+      "n_sentences": 12,
+      "nchar": 726
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "長崎遊学中の逸事",
+      "start": 21920,
+      "end": 22713,
+      "n_sentences": 12,
+      "nchar": 794
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "長崎遊学",
+      "title": "師弟アベコベ",
+      "start": 22720,
+      "end": 23528,
+      "n_sentences": 16,
+      "nchar": 809
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "大阪修業",
+      "title": "大阪修業",
+      "start": 23533,
+      "end": 23924,
+      "n_sentences": 6,
+      "nchar": 392
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "兄弟共に病気",
+      "start": 23931,
+      "end": 24531,
+      "n_sentences": 10,
+      "nchar": 601
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "緒方先生の深切",
+      "start": 24539,
+      "end": 25282,
+      "n_sentences": 14,
+      "nchar": 744
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "兄弟中津に帰る",
+      "start": 25290,
+      "end": 25589,
+      "n_sentences": 5,
+      "nchar": 300
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "家兄の不幸再遊困難",
+      "start": 25599,
+      "end": 26733,
+      "n_sentences": 22,
+      "nchar": 1135
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "母と直談",
+      "start": 26738,
+      "end": 27316,
+      "n_sentences": 21,
+      "nchar": 579
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "四十両の借金家財を売る",
+      "start": 27328,
+      "end": 28505,
+      "n_sentences": 24,
+      "nchar": 1178
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "築城書を盗写す",
+      "start": 28513,
+      "end": 30219,
+      "n_sentences": 29,
+      "nchar": 1707
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "医家に砲術修業の願書",
+      "start": 30230,
+      "end": 31059,
+      "n_sentences": 27,
+      "nchar": 830
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "母の病気",
+      "start": 31064,
+      "end": 31612,
+      "n_sentences": 7,
+      "nchar": 549
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "先生の大恩、緒方の食客となる",
+      "start": 31627,
+      "end": 32339,
+      "n_sentences": 13,
+      "nchar": 713
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "書生の生活酒の悪癖",
+      "start": 32349,
+      "end": 33415,
+      "n_sentences": 15,
+      "nchar": 1067
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "血に交わりて赤くならず",
+      "start": 33427,
+      "end": 34772,
+      "n_sentences": 21,
+      "nchar": 1346
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "書生を懲らしめる",
+      "start": 34781,
+      "end": 35931,
+      "n_sentences": 30,
+      "nchar": 1151
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪修業",
+      "title": "塾長になる",
+      "start": 35937,
+      "end": 36528,
+      "n_sentences": 7,
+      "nchar": 592
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "緒方の塾風",
+      "title": "緒方の塾風",
+      "start": 36534,
+      "end": 37208,
+      "n_sentences": 11,
+      "nchar": 675
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "塾生裸体",
+      "start": 37213,
+      "end": 37717,
+      "n_sentences": 11,
+      "nchar": 505
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "裸体の奇談失策",
+      "start": 37725,
+      "end": 38465,
+      "n_sentences": 18,
+      "nchar": 741
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "不潔に頓着せず",
+      "start": 38473,
+      "end": 39169,
+      "n_sentences": 14,
+      "nchar": 697
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "豚を殺す",
+      "start": 39174,
+      "end": 39636,
+      "n_sentences": 13,
+      "nchar": 463
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "熊の解剖",
+      "start": 39641,
+      "end": 40390,
+      "n_sentences": 16,
+      "nchar": 750
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "芝居見物の失策",
+      "start": 40398,
+      "end": 40883,
+      "n_sentences": 10,
+      "nchar": 486
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "喧嘩の真似",
+      "start": 40889,
+      "end": 41295,
+      "n_sentences": 13,
+      "nchar": 407
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "弁天小僧",
+      "start": 41300,
+      "end": 41807,
+      "n_sentences": 11,
+      "nchar": 508
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "チボと呼ばれる",
+      "start": 41815,
+      "end": 42181,
+      "n_sentences": 10,
+      "nchar": 367
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "無神無仏",
+      "start": 42186,
+      "end": 42580,
+      "n_sentences": 11,
+      "nchar": 395
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "遊女の贋手紙",
+      "start": 42587,
+      "end": 44079,
+      "n_sentences": 25,
+      "nchar": 1493
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "御幣担ぎを冷かす",
+      "start": 44088,
+      "end": 44644,
+      "n_sentences": 8,
+      "nchar": 557
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "欺て河豚を喰わせる",
+      "start": 44654,
+      "end": 44964,
+      "n_sentences": 8,
+      "nchar": 311
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "料理茶屋の物を盗む",
+      "start": 44974,
+      "end": 45324,
+      "n_sentences": 7,
+      "nchar": 351
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "難波橋から小皿を投ず",
+      "start": 45335,
+      "end": 46008,
+      "n_sentences": 14,
+      "nchar": 674
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "禁酒から煙草",
+      "start": 46015,
+      "end": 47074,
+      "n_sentences": 26,
+      "nchar": 1060
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "桃山から帰て火事場に働く",
+      "start": 47087,
+      "end": 48607,
+      "n_sentences": 35,
+      "nchar": 1521
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "塾生の勉強",
+      "start": 48613,
+      "end": 49669,
+      "n_sentences": 17,
+      "nchar": 1057
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "原本写本会読の法",
+      "start": 49678,
+      "end": 50827,
+      "n_sentences": 21,
+      "nchar": 1150
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "自身自力の研究",
+      "start": 50835,
+      "end": 52292,
+      "n_sentences": 28,
+      "nchar": 1458
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "写本の生活",
+      "start": 52298,
+      "end": 53176,
+      "n_sentences": 21,
+      "nchar": 879
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "工芸伎術に熱心",
+      "start": 53184,
+      "end": 55213,
+      "n_sentences": 38,
+      "nchar": 2030
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "黒田公の原書を引取る",
+      "start": 55224,
+      "end": 56723,
+      "n_sentences": 26,
+      "nchar": 1500
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "大阪書生の特色",
+      "start": 56731,
+      "end": 57765,
+      "n_sentences": 22,
+      "nchar": 1035
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "漢家を敵視す",
+      "start": 57772,
+      "end": 58303,
+      "n_sentences": 11,
+      "nchar": 532
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "緒方の塾風",
+      "title": "目的なしの勉強",
+      "start": 58311,
+      "end": 58682,
+      "n_sentences": 6,
+      "nchar": 372
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "大阪を去て江戸に行く",
+      "start": 58693,
+      "end": 59450,
+      "n_sentences": 14,
+      "nchar": 758
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "三人同行",
+      "start": 59455,
+      "end": 60184,
+      "n_sentences": 15,
+      "nchar": 730
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "江戸に学ぶに非ず教るなり",
+      "start": 60197,
+      "end": 61160,
+      "n_sentences": 15,
+      "nchar": 964
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "英学発心",
+      "start": 61165,
+      "end": 61639,
+      "n_sentences": 13,
+      "nchar": 475
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "小石川に通う",
+      "start": 61646,
+      "end": 62846,
+      "n_sentences": 22,
+      "nchar": 1201
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "蕃書調所に入門",
+      "start": 62854,
+      "end": 63662,
+      "n_sentences": 17,
+      "nchar": 809
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "大阪を去て江戸に行く",
+      "title": "英学の友を求む",
+      "start": 63670,
+      "end": 65212,
+      "n_sentences": 32,
+      "nchar": 1543
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "始めて亜米利加に渡る",
+      "start": 65223,
+      "end": 65226,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "咸臨丸",
+      "start": 65230,
+      "end": 66147,
+      "n_sentences": 9,
+      "nchar": 918
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "木村摂津守",
+      "start": 66153,
+      "end": 66748,
+      "n_sentences": 11,
+      "nchar": 596
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "浦賀に上陸して酒を飲む",
+      "start": 66760,
+      "end": 67358,
+      "n_sentences": 13,
+      "nchar": 599
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "銀貨狼藉",
+      "start": 67363,
+      "end": 68299,
+      "n_sentences": 18,
+      "nchar": 937
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "牢屋に大地震の如し",
+      "start": 68309,
+      "end": 69086,
+      "n_sentences": 15,
+      "nchar": 778
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "日本国人の大胆",
+      "start": 69094,
+      "end": 69698,
+      "n_sentences": 10,
+      "nchar": 605
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "米国人の歓迎祝砲",
+      "start": 69707,
+      "end": 70885,
+      "n_sentences": 21,
+      "nchar": 1179
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "敷物に驚く",
+      "start": 70891,
+      "end": 71696,
+      "n_sentences": 16,
+      "nchar": 806
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "磊落書生も花嫁の如し",
+      "start": 71707,
+      "end": 72098,
+      "n_sentences": 4,
+      "nchar": 392
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "女尊男卑の風俗に驚",
+      "start": 72108,
+      "end": 72650,
+      "n_sentences": 16,
+      "nchar": 543
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "事物の説明に隔靴の歎あり",
+      "start": 72663,
+      "end": 73394,
+      "n_sentences": 21,
+      "nchar": 732
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "ワシントンの子孫如何と問う",
+      "start": 73408,
+      "end": 74012,
+      "n_sentences": 10,
+      "nchar": 605
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "軍艦の修繕に価を求めず",
+      "start": 74024,
+      "end": 74209,
+      "n_sentences": 6,
+      "nchar": 186
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "始めて日本に英辞書を入る",
+      "start": 74222,
+      "end": 74319,
+      "n_sentences": 3,
+      "nchar": 98
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "義勇兵",
+      "start": 74323,
+      "end": 74900,
+      "n_sentences": 7,
+      "nchar": 578
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "布哇寄港",
+      "start": 74905,
+      "end": 75286,
+      "n_sentences": 6,
+      "nchar": 382
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "少女の写真",
+      "start": 75292,
+      "end": 75939,
+      "n_sentences": 12,
+      "nchar": 648
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "不在中桜田の事変",
+      "start": 75948,
+      "end": 76955,
+      "n_sentences": 11,
+      "nchar": 1008
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "始めて亜米利加に渡る",
+      "title": "幕府に雇わる",
+      "start": 76962,
+      "end": 77614,
+      "n_sentences": 10,
+      "nchar": 653
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "欧羅巴各国に行く",
+      "title": "欧羅巴各国に行く",
+      "start": 77623,
+      "end": 79345,
+      "n_sentences": 17,
+      "nchar": 1723
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "旅行中用意の品々失策又失策",
+      "start": 79359,
+      "end": 80408,
+      "n_sentences": 11,
+      "nchar": 1050
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "欧洲の政風人情",
+      "start": 80416,
+      "end": 80985,
+      "n_sentences": 8,
+      "nchar": 570
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "土地の売買勝手次第",
+      "start": 80995,
+      "end": 81455,
+      "n_sentences": 10,
+      "nchar": 461
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "見物自由の中又不自由",
+      "start": 81466,
+      "end": 82253,
+      "n_sentences": 11,
+      "nchar": 788
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "血を恐れる",
+      "start": 82259,
+      "end": 83035,
+      "n_sentences": 13,
+      "nchar": 777
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "事情探索の胸算",
+      "start": 83043,
+      "end": 84047,
+      "n_sentences": 16,
+      "nchar": 1005
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "樺太の境界談判",
+      "start": 84055,
+      "end": 84517,
+      "n_sentences": 4,
+      "nchar": 463
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "露政府の厚遇",
+      "start": 84524,
+      "end": 85189,
+      "n_sentences": 16,
+      "nchar": 666
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "露国に止まることを勧む",
+      "start": 85201,
+      "end": 86486,
+      "n_sentences": 23,
+      "nchar": 1286
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "欧羅巴各国に行く",
+      "title": "生麦の報道到来して使節苦しむ",
+      "start": 86501,
+      "end": 87150,
+      "n_sentences": 14,
+      "nchar": 650
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "攘夷論",
+      "title": "攘夷論",
+      "start": 87154,
+      "end": 87157,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "攘夷論の鋒先洋学者に向う",
+      "start": 87170,
+      "end": 88799,
+      "n_sentences": 26,
+      "nchar": 1630
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "英艦来る",
+      "start": 88804,
+      "end": 89681,
+      "n_sentences": 9,
+      "nchar": 878
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "仏国公使無法に威張る",
+      "start": 89692,
+      "end": 89898,
+      "n_sentences": 4,
+      "nchar": 207
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "事態いよ／＼迫る",
+      "start": 89907,
+      "end": 90440,
+      "n_sentences": 9,
+      "nchar": 534
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "米と味噌と大失策",
+      "start": 90449,
+      "end": 91026,
+      "n_sentences": 7,
+      "nchar": 578
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "小笠原壱岐守",
+      "start": 91033,
+      "end": 91322,
+      "n_sentences": 5,
+      "nchar": 290
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "鹿児島湾の戦争",
+      "start": 91330,
+      "end": 92364,
+      "n_sentences": 15,
+      "nchar": 1035
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "松木、五代、英艦に投ず",
+      "start": 92376,
+      "end": 93009,
+      "n_sentences": 12,
+      "nchar": 634
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "薩人、英人と談判",
+      "start": 93018,
+      "end": 94255,
+      "n_sentences": 11,
+      "nchar": 1238
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "松木、五代、埼玉郡に潜む",
+      "start": 94268,
+      "end": 95966,
+      "n_sentences": 20,
+      "nchar": 1699
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "始めて松木に逢う",
+      "start": 95975,
+      "end": 96880,
+      "n_sentences": 15,
+      "nchar": 906
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "夢中で錨を還す",
+      "start": 96888,
+      "end": 97737,
+      "n_sentences": 9,
+      "nchar": 850
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "緒方先生の急病村田蔵六の変態",
+      "start": 97752,
+      "end": 99080,
+      "n_sentences": 28,
+      "nchar": 1329
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "外交機密を写取る",
+      "start": 99089,
+      "end": 99580,
+      "n_sentences": 10,
+      "nchar": 492
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "脇屋卯三郎の切腹",
+      "start": 99589,
+      "end": 101043,
+      "n_sentences": 17,
+      "nchar": 1455
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "下ノ関の攘夷",
+      "start": 101050,
+      "end": 101403,
+      "n_sentences": 4,
+      "nchar": 354
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "剣術の全盛",
+      "start": 101409,
+      "end": 102059,
+      "n_sentences": 11,
+      "nchar": 651
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "攘夷論",
+      "title": "刀剣を売払う",
+      "start": 102066,
+      "end": 102628,
+      "n_sentences": 7,
+      "nchar": 563
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "再度米国行",
+      "title": "再度米国行",
+      "start": 102634,
+      "end": 103278,
+      "n_sentences": 14,
+      "nchar": 645
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "太平海の郵便汽船始めて通ず",
+      "start": 103292,
+      "end": 104091,
+      "n_sentences": 13,
+      "nchar": 800
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "吾妻艦を買う",
+      "start": 104098,
+      "end": 104572,
+      "n_sentences": 8,
+      "nchar": 475
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "幕府人の無法を厭う、安いドルラル",
+      "start": 104589,
+      "end": 105373,
+      "n_sentences": 11,
+      "nchar": 785
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "御国益論に抵抗す",
+      "start": 105382,
+      "end": 106459,
+      "n_sentences": 16,
+      "nchar": 1078
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "幕府を倒せ",
+      "start": 106465,
+      "end": 107193,
+      "n_sentences": 20,
+      "nchar": 729
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "穢多に革細工",
+      "start": 107200,
+      "end": 107693,
+      "n_sentences": 11,
+      "nchar": 494
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "謹慎を命ぜらる",
+      "start": 107701,
+      "end": 107913,
+      "n_sentences": 6,
+      "nchar": 213
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "福澤の実兄薩州に在り",
+      "start": 107924,
+      "end": 108575,
+      "n_sentences": 10,
+      "nchar": 652
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "再度米国行",
+      "title": "長官に対して不従順",
+      "start": 108585,
+      "end": 109189,
+      "n_sentences": 9,
+      "nchar": 605
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "王政維新",
+      "title": "王政維新",
+      "start": 109194,
+      "end": 109600,
+      "n_sentences": 6,
+      "nchar": 407
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "維新の際に一身の進退",
+      "start": 109611,
+      "end": 109858,
+      "n_sentences": 5,
+      "nchar": 248
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "門閥の人を悪まずしてその悪習を悪む",
+      "start": 109876,
+      "end": 110441,
+      "n_sentences": 6,
+      "nchar": 566
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "父母の遺伝",
+      "start": 110447,
+      "end": 110987,
+      "n_sentences": 8,
+      "nchar": 541
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "本藩に対して功名心なし",
+      "start": 110999,
+      "end": 112059,
+      "n_sentences": 16,
+      "nchar": 1061
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "拝領の紋服をその日に売る",
+      "start": 112072,
+      "end": 112905,
+      "n_sentences": 21,
+      "nchar": 834
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "主従の間も売言葉に買言葉",
+      "start": 112918,
+      "end": 113733,
+      "n_sentences": 14,
+      "nchar": 816
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "長州征伐に学生の帰藩を留める",
+      "start": 113748,
+      "end": 114329,
+      "n_sentences": 6,
+      "nchar": 582
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "幕府にも感服せず",
+      "start": 114338,
+      "end": 114832,
+      "n_sentences": 8,
+      "nchar": 495
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "洋行船中の談話",
+      "start": 114840,
+      "end": 115789,
+      "n_sentences": 13,
+      "nchar": 950
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "葵の紋の御威光",
+      "start": 115797,
+      "end": 116323,
+      "n_sentences": 8,
+      "nchar": 527
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "幕府の攘夷主義",
+      "start": 116331,
+      "end": 123404,
+      "n_sentences": 100,
+      "nchar": 7074
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "義塾次第に繁昌",
+      "start": 123412,
+      "end": 123903,
+      "n_sentences": 7,
+      "nchar": 492
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "官賊の間に偏せず党せず",
+      "start": 123915,
+      "end": 124349,
+      "n_sentences": 8,
+      "nchar": 435
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "古川節蔵脱走",
+      "start": 124356,
+      "end": 124880,
+      "n_sentences": 7,
+      "nchar": 525
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "発狂病人一条米国より帰来",
+      "start": 124893,
+      "end": 126069,
+      "n_sentences": 22,
+      "nchar": 1177
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "新政府の御用召",
+      "start": 126077,
+      "end": 126654,
+      "n_sentences": 11,
+      "nchar": 578
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "学者を誉めるなら豆腐屋も誉めろ",
+      "start": 126670,
+      "end": 127404,
+      "n_sentences": 7,
+      "nchar": 735
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "英国王子に潔身の祓",
+      "start": 127414,
+      "end": 128320,
+      "n_sentences": 8,
+      "nchar": 907
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "米国前の国務卿又日本を評す",
+      "start": 128334,
+      "end": 128743,
+      "n_sentences": 7,
+      "nchar": 410
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "子供の行末を思う",
+      "start": 128752,
+      "end": 129168,
+      "n_sentences": 3,
+      "nchar": 417
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "授業料の濫觴",
+      "start": 129175,
+      "end": 130082,
+      "n_sentences": 10,
+      "nchar": 908
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "上野の戦争",
+      "start": 130088,
+      "end": 130398,
+      "n_sentences": 6,
+      "nchar": 311
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "日本国中唯慶應義塾のみ",
+      "start": 130410,
+      "end": 130952,
+      "n_sentences": 8,
+      "nchar": 543
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "塾の始末に困る、楽書無用",
+      "start": 130965,
+      "end": 132071,
+      "n_sentences": 19,
+      "nchar": 1107
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "始めて文部省",
+      "start": 132078,
+      "end": 132622,
+      "n_sentences": 7,
+      "nchar": 545
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "教育の方針は数理と独立",
+      "start": 132634,
+      "end": 134453,
+      "n_sentences": 22,
+      "nchar": 1820
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "著書飜訳一切独立",
+      "start": 134462,
+      "end": 134750,
+      "n_sentences": 5,
+      "nchar": 289
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "義塾三田に移る",
+      "start": 134758,
+      "end": 136030,
+      "n_sentences": 9,
+      "nchar": 1273
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "敬礼を止める",
+      "start": 136037,
+      "end": 137069,
+      "n_sentences": 18,
+      "nchar": 1033
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "地所払下",
+      "start": 137074,
+      "end": 138535,
+      "n_sentences": 11,
+      "nchar": 1462
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "王政維新",
+      "title": "教員金の多少を争う",
+      "start": 138545,
+      "end": 139158,
+      "n_sentences": 9,
+      "nchar": 614
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "暗殺の心配",
+      "title": "暗殺の心配",
+      "start": 139164,
+      "end": 139695,
+      "n_sentences": 10,
+      "nchar": 532
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "床の下から逃げる積り",
+      "start": 139706,
+      "end": 139887,
+      "n_sentences": 3,
+      "nchar": 182
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "暗殺の歴史",
+      "start": 139893,
+      "end": 140684,
+      "n_sentences": 9,
+      "nchar": 792
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "廻国巡礼を羨む",
+      "start": 140692,
+      "end": 141009,
+      "n_sentences": 5,
+      "nchar": 318
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "長州室津の心配",
+      "start": 141017,
+      "end": 141453,
+      "n_sentences": 4,
+      "nchar": 437
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "箱根の心配",
+      "start": 141459,
+      "end": 141635,
+      "n_sentences": 3,
+      "nchar": 177
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "中村栗園先生の門を素通り",
+      "start": 141648,
+      "end": 142183,
+      "n_sentences": 8,
+      "nchar": 536
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "増田宗太郎に窺わる",
+      "start": 142193,
+      "end": 143157,
+      "n_sentences": 12,
+      "nchar": 965
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "一夜の危険",
+      "start": 143163,
+      "end": 144174,
+      "n_sentences": 6,
+      "nchar": 1012
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "老母の大坂見物も叶わず",
+      "start": 144186,
+      "end": 144471,
+      "n_sentences": 3,
+      "nchar": 286
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "警戒却て無益なり",
+      "start": 144480,
+      "end": 145002,
+      "n_sentences": 10,
+      "nchar": 523
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "暗殺の心配",
+      "title": "疑心暗鬼互に走る",
+      "start": 145011,
+      "end": 146705,
+      "n_sentences": 25,
+      "nchar": 1695
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "雑記",
+      "title": "雑記",
+      "start": 146708,
+      "end": 146711,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "暗殺の患は政治家の方に廻わる",
+      "start": 146726,
+      "end": 147069,
+      "n_sentences": 3,
+      "nchar": 344
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "剣を棄てゝ剣を揮う",
+      "start": 147079,
+      "end": 148059,
+      "n_sentences": 16,
+      "nchar": 981
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "扇子から懐剣が出る",
+      "start": 148069,
+      "end": 148702,
+      "n_sentences": 12,
+      "nchar": 634
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "和田与四郎壮士を挑む",
+      "start": 148713,
+      "end": 149170,
+      "n_sentences": 6,
+      "nchar": 458
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "百姓に乗馬を強ゆ",
+      "start": 149179,
+      "end": 149585,
+      "n_sentences": 6,
+      "nchar": 407
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "路傍の人の硬軟を試る",
+      "start": 149596,
+      "end": 151078,
+      "n_sentences": 10,
+      "nchar": 1483
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "雑記",
+      "title": "独立敢て新事例を開く",
+      "start": 151089,
+      "end": 159911,
+      "n_sentences": 83,
+      "nchar": 8823
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "一身一家経済の由来",
+      "title": "一身一家経済の由来",
+      "start": 159921,
+      "end": 159924,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "頼母子の金弐朱を返す",
+      "start": 159935,
+      "end": 161081,
+      "n_sentences": 21,
+      "nchar": 1147
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "金がなければ出来る時まで待つ",
+      "start": 161096,
+      "end": 162148,
+      "n_sentences": 15,
+      "nchar": 1053
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "駕籠に乗らず下駄、傘を買う",
+      "start": 162162,
+      "end": 162823,
+      "n_sentences": 11,
+      "nchar": 662
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "事変の当日、約束の金を渡す",
+      "start": 162837,
+      "end": 164830,
+      "n_sentences": 29,
+      "nchar": 1994
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "子供の学資金を謝絶す",
+      "start": 164841,
+      "end": 166933,
+      "n_sentences": 27,
+      "nchar": 2093
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "乗船切符を偽らず",
+      "start": 166942,
+      "end": 167732,
+      "n_sentences": 12,
+      "nchar": 791
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "本藩の扶持米を辞退す",
+      "start": 167743,
+      "end": 168812,
+      "n_sentences": 19,
+      "nchar": 1070
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "本藩に対してはその卑劣朝鮮人の如し",
+      "start": 168830,
+      "end": 169287,
+      "n_sentences": 10,
+      "nchar": 458
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "百五十両を掠め去る",
+      "start": 169297,
+      "end": 170310,
+      "n_sentences": 7,
+      "nchar": 1014
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "原書を名にして金を貪る",
+      "start": 170322,
+      "end": 170861,
+      "n_sentences": 4,
+      "nchar": 540
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "人間は社会の虫なり",
+      "start": 170871,
+      "end": 171739,
+      "n_sentences": 11,
+      "nchar": 869
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "支那の文明、望むべからず",
+      "start": 171752,
+      "end": 172075,
+      "n_sentences": 6,
+      "nchar": 324
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "旧藩の平穏は自から原因あり",
+      "start": 172089,
+      "end": 172524,
+      "n_sentences": 5,
+      "nchar": 436
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "藩の重役に因循姑息説を説く",
+      "start": 172538,
+      "end": 172939,
+      "n_sentences": 4,
+      "nchar": 402
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "武器売却を勧む",
+      "start": 172947,
+      "end": 174060,
+      "n_sentences": 4,
+      "nchar": 1114
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "武士の丸腰",
+      "start": 174066,
+      "end": 174546,
+      "n_sentences": 8,
+      "nchar": 481
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "商売の実地を知らず",
+      "start": 174556,
+      "end": 175022,
+      "n_sentences": 5,
+      "nchar": 467
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "火斗を買て貨幣法の間違いを知る",
+      "start": 175038,
+      "end": 175666,
+      "n_sentences": 7,
+      "nchar": 629
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "簿記法を飜訳して簿記を見るに面倒なり",
+      "start": 175685,
+      "end": 176272,
+      "n_sentences": 10,
+      "nchar": 588
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "借用証書があらば百万円遣ろう",
+      "start": 176287,
+      "end": 177095,
+      "n_sentences": 12,
+      "nchar": 809
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "金を預けるも面倒なり",
+      "start": 177106,
+      "end": 177461,
+      "n_sentences": 4,
+      "nchar": 356
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "仮初にも愚痴を云わず",
+      "start": 177472,
+      "end": 178352,
+      "n_sentences": 4,
+      "nchar": 881
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "他人に私事を語らず",
+      "start": 178362,
+      "end": 178875,
+      "n_sentences": 5,
+      "nchar": 514
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "按摩を学ぶ",
+      "start": 178881,
+      "end": 179449,
+      "n_sentences": 7,
+      "nchar": 569
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "一身一家経済の由来",
+      "title": "一大投機",
+      "start": 179454,
+      "end": 180590,
+      "n_sentences": 15,
+      "nchar": 1137
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "品行家風",
+      "title": "品行家風",
+      "start": 180595,
+      "end": 180598,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "莫逆の友なし",
+      "start": 180605,
+      "end": 181116,
+      "n_sentences": 5,
+      "nchar": 512
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "大言壮語の中、忌むべきを忌む",
+      "start": 181131,
+      "end": 181660,
+      "n_sentences": 8,
+      "nchar": 530
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "始めて上野、向島を見る",
+      "start": 181672,
+      "end": 182201,
+      "n_sentences": 8,
+      "nchar": 530
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "小僧に盃を差す",
+      "start": 182209,
+      "end": 182925,
+      "n_sentences": 9,
+      "nchar": 717
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "嫌疑を憚らず",
+      "start": 182932,
+      "end": 183411,
+      "n_sentences": 7,
+      "nchar": 480
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "醜声外聞の評判却て名誉",
+      "start": 183423,
+      "end": 183876,
+      "n_sentences": 9,
+      "nchar": 454
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "始めて東京の芝居を観る",
+      "start": 183888,
+      "end": 184383,
+      "n_sentences": 5,
+      "nchar": 496
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "不風流の由来",
+      "start": 184390,
+      "end": 185346,
+      "n_sentences": 14,
+      "nchar": 957
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "妻を娶て九子を生む",
+      "start": 185356,
+      "end": 185677,
+      "n_sentences": 7,
+      "nchar": 322
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "子供の活動を妨げず",
+      "start": 185687,
+      "end": 186261,
+      "n_sentences": 9,
+      "nchar": 575
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "家に秘密事なし",
+      "start": 186269,
+      "end": 186432,
+      "n_sentences": 4,
+      "nchar": 164
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "礼儀足らざるが如し",
+      "start": 186442,
+      "end": 186794,
+      "n_sentences": 7,
+      "nchar": 353
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "子女の間に軽重なし",
+      "start": 186804,
+      "end": 187925,
+      "n_sentences": 13,
+      "nchar": 1122
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "西洋流の遺言法に感服せず",
+      "start": 187938,
+      "end": 188186,
+      "n_sentences": 5,
+      "nchar": 249
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "体育を先にす",
+      "start": 188193,
+      "end": 189331,
+      "n_sentences": 21,
+      "nchar": 1139
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "子女幼時の記事",
+      "start": 189339,
+      "end": 189716,
+      "n_sentences": 5,
+      "nchar": 378
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "三百何十通の手紙",
+      "start": 189725,
+      "end": 190251,
+      "n_sentences": 9,
+      "nchar": 527
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "品行家風",
+      "title": "一身の品行、亦自から効力あり",
+      "start": 190266,
+      "end": 191506,
+      "n_sentences": 12,
+      "nchar": 1241
+    },
+    {
+      "part": "body",
+      "level": "o",
+      "chapter": "老余の半生",
+      "title": "老余の半生",
+      "start": 191512,
+      "end": 191515,
+      "n_sentences": 1,
+      "nchar": 4
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "仕官を嫌う由縁",
+      "start": 191523,
+      "end": 192778,
+      "n_sentences": 11,
+      "nchar": 1256
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "問題更らに起る",
+      "start": 192786,
+      "end": 193001,
+      "n_sentences": 3,
+      "nchar": 216
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "殻威張の群に入るべからず",
+      "start": 193014,
+      "end": 193562,
+      "n_sentences": 8,
+      "nchar": 549
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "身の不品行は人種を殊にするが如し",
+      "start": 193579,
+      "end": 194092,
+      "n_sentences": 8,
+      "nchar": 514
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "忠臣義士の浮薄を厭う",
+      "start": 194103,
+      "end": 195679,
+      "n_sentences": 12,
+      "nchar": 1577
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "独立の手本を示さんとす",
+      "start": 195691,
+      "end": 197069,
+      "n_sentences": 20,
+      "nchar": 1379
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "政治の診察医にして開業医に非ず",
+      "start": 197085,
+      "end": 197307,
+      "n_sentences": 4,
+      "nchar": 223
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "明治十四年の政変",
+      "start": 197316,
+      "end": 198764,
+      "n_sentences": 12,
+      "nchar": 1449
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "保安条例",
+      "start": 198769,
+      "end": 199532,
+      "n_sentences": 10,
+      "nchar": 764
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "一片の論説能く天下の人心を動かす",
+      "start": 199549,
+      "end": 201270,
+      "n_sentences": 15,
+      "nchar": 1722
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "時事新報",
+      "start": 201275,
+      "end": 202544,
+      "n_sentences": 15,
+      "nchar": 1270
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "事を為すに極端を想像す",
+      "start": 202556,
+      "end": 204450,
+      "n_sentences": 27,
+      "nchar": 1895
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "身体の養生",
+      "start": 204456,
+      "end": 205540,
+      "n_sentences": 18,
+      "nchar": 1085
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "漸く酒を節す",
+      "start": 205547,
+      "end": 206567,
+      "n_sentences": 10,
+      "nchar": 1021
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "身体運動",
+      "start": 206572,
+      "end": 207392,
+      "n_sentences": 17,
+      "nchar": 821
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "病に媚びず",
+      "start": 207398,
+      "end": 208670,
+      "n_sentences": 19,
+      "nchar": 1273
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "居合、米搗",
+      "start": 208676,
+      "end": 208903,
+      "n_sentences": 3,
+      "nchar": 228
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "行路変化多し",
+      "start": 208910,
+      "end": 210241,
+      "n_sentences": 13,
+      "nchar": 1332
+    },
+    {
+      "part": "body",
+      "level": "mado",
+      "chapter": "老余の半生",
+      "title": "人間の慾に際限なし",
+      "start": 210251,
+      "end": 210575,
+      "n_sentences": 4,
+      "nchar": 325
+    }
+  ]
+}

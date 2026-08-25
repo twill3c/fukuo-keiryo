@@ -1,0 +1,21 @@
+# R/ は純関数のみ(N-02)。IO は build/io.R に集約してあるので、テストからは両方を読み込む。
+.here <- normalizePath(file.path(dirname(dirname(getwd()))), winslash = "/")
+for (f in list.files(file.path(.here, "R"), pattern = "[.]R$", full.names = TRUE)) source(f, encoding = "UTF-8")
+source(file.path(.here, "build", "io.R"), encoding = "UTF-8")
+raw_path <- function(name) file.path(.here, "data", "raw", name)
+proj_root <- function() .here
+
+# 実データの読み込み・解析は重い。テスト間で使い回す(結果は不変なので共有して差し支えない)。
+.cache <- new.env(parent = emptyenv())
+fixture_text <- function() {
+  if (is.null(.cache$txt)) .cache$txt <- az_read_text_zip(raw_path("1864_ruby_61551.zip"))
+  .cache$txt
+}
+fixture_parsed <- function() {
+  if (is.null(.cache$parsed)) .cache$parsed <- az_txt_parse(az_txt_split(fixture_text())$body)
+  .cache$parsed
+}
+fixture_html <- function() {
+  if (is.null(.cache$html)) .cache$html <- az_read_xhtml(raw_path("1864_61590.html"))
+  .cache$html
+}
