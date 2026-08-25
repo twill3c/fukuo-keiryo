@@ -1,0 +1,4 @@
+id,url,sha256,bytes,charset,fetched_at,license,note
+card1864,https://www.aozora.gr.jp/cards/000296/card1864.html,5435b294b6061aa5f72f430d24d86f88aed3d5ad946ee1e871a7bc19109e56d9,10117,UTF-8,2026-08-26,public-domain,福翁自伝の図書カード(書誌・底本・入力校正者)
+text1864,https://www.aozora.gr.jp/cards/000296/files/1864_ruby_61551.zip,95e83c5327f1d964ea181a0584e2829fc3662a52ddf4ec7691e81abf56f04dd7,251995,Shift_JIS,2026-08-26,public-domain,テキスト版(ルビあり)。展開後 02fukuo_jiden.txt
+xhtml1864,https://www.aozora.gr.jp/cards/000296/files/1864_61590.html,bae2aa6dd26942a96688733ef5218b1b046e9aa0c81d7673972dd99eb01cd057,1317714,Shift_JIS,2026-08-26,public-domain,XHTML 版。G-02 二実装照合の相手方
