@@ -1,0 +1,26 @@
+Package: fukuokeiryo
+Title: Fukuo Keiryo — Measuring the Dictated Autobiography (fukuo-keiryo)
+Version: 0.0.1
+Description: A quantitative study of Fukuzawa Yukichi's "Fukuo Jiden" (Aozora
+    Bunko card1864) focused on one fact: the book was dictated. Detects where
+    the polite (keitai) register rises and falls across the text, with
+    change-point detection, permutation tests, bootstrap intervals and a null
+    calibration gate. Rendered with ggplot2 + svglite and published as a static
+    site on Vercel. This DESCRIPTION pins the dependency list; the project is
+    built with build/build_all.R, not R CMD build.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Imports:
+    stringi,
+    xml2,
+    dplyr,
+    ggplot2,
+    glue,
+    jsonlite,
+    svglite,
+    digest,
+    changepoint,
+    boot,
+    ca
+Suggests:
+    testthat
