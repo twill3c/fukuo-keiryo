@@ -19,3 +19,21 @@ fixture_html <- function() {
   if (is.null(.cache$html)) .cache$html <- az_read_xhtml(raw_path("1864_61590.html"))
   .cache$html
 }
+
+# L2: 実データの文テーブル(part 付き)。重いのでループ間で使い回す。
+fixture_registers <- function() {
+  if (is.null(.cache$reg)) {
+    pp <- fixture_parsed()
+    h <- az_headings(pp)
+    sec <- az_sections(pp, h)
+    sent <- do.call(rbind, lapply(seq_len(nrow(sec)), function(i) {
+      x <- az_split_sentences(sec$text[i])
+      if (!length(x)) return(NULL)
+      data.frame(section = i, idx = seq_along(x), text = x,
+                 part = sec$part[i], chapter = sec$chapter[i],
+                 stringsAsFactors = FALSE)
+    }))
+    .cache$reg <- az_register_table(sent)
+  }
+  .cache$reg
+}
