@@ -1,5 +1,7 @@
 # 福翁計量(fukuo-keiryo)
 
+**本番 → https://fukuo-keiryo.vercel.app**
+
 福澤諭吉『福翁自伝』を「**口述筆記である**」という一点に絞って計量する静的サイト。
 
 『福翁自伝』は速記者への口授を福澤本人が校正したものである。だから本文には
@@ -10,16 +12,31 @@
 - 素材: 青空文庫 card1864(著作権消滅)。対照は同一著者の**書字**テキストのみ
 - 実装: R(ggplot2 + svglite)。R はローカルで走り、`out/` を静的サイトとして Vercel へ配信する
 - 仕様: [SPEC.md](SPEC.md) / テスト: [TEST_SPEC.md](TEST_SPEC.md) / 規律: [AGENTS.md](AGENTS.md)
+- 解説: [読み方](https://claude.ai/code/artifact/01cce047-cfef-4ded-b3d8-54170336e43c) / [設計図](https://claude.ai/code/artifact/0734c9cf-0431-4d7f-afdc-0467665a5d63)
+- 詳細: [検出と検定](docs/detection.md) / [対照群](docs/taisho.md) / [分類規則](docs/style_rules.md) / [配布物の実測](docs/notation.md) / [サイトの作り](docs/site.md) / [権利](docs/rights.md)
 
 ## ビルド
 
 ```
-Rscript build/build_all.R    # 取得 → 指標 → 検定 → 作図 → out/
-Rscript build/verify.R       # 品質ゲート G-01〜G-06
+Rscript build/build_all.R    # L1 素材 → L2 指標 → L3 検定 → 作図 → 対照 → out/
+Rscript build/verify.R       # 品質ゲート(testthat 434 assertions)
 ```
+
+デプロイは `cd out && vercel deploy --prod --yes`。R はローカルでのみ走り、`out/` を静的配信する。
 
 ## 注意
 
 本文の鉤括弧は閉じない。したがって会話文と地の文を機械的に分離できない。
 本プロジェクトは分離を装わず、**会話込み / 会話除外の二系統**を並べて出し、
 結論が会話の扱いで変わるかどうかを画面上で示す。
+
+## 主な結果
+
+| | 敬体 | 常体 | 文語 |
+|---|---|---|---|
+| 話した(福翁自伝・口述 2,992 文) | **14.9%** | **79.2%** | 0.8% |
+| 書いた(福澤の 30 篇 5,017 文) | **0.02%** | 9.2% | **86.8%** |
+
+敬体率は本の中で二度折れる(節 42/43 と 149/150、いずれも p = 0.001)。
+区間は 18.1% → 6.2% → 25.7% で、三つの 95% 信頼区間は重ならない。
+帰無較正の偽陽性率は 0.035 / 0.040(名目 0.05・上限 0.10)。
