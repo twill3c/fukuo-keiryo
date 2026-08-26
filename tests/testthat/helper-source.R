@@ -52,3 +52,9 @@ fixture_series <- function() {
   }
   .cache$series
 }
+
+# L5: 対照群(福澤が書いた 30 篇)。全篇の往復検査と二実装照合の結果も併せて持つ。
+fixture_taisho <- function() {
+  if (is.null(.cache$taisho)) .cache$taisho <- az_load_taisho(proj_root())
+  .cache$taisho
+}

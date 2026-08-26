@@ -38,6 +38,11 @@ az_xhtml_body <- function(html) {
   # 割注: テキスト版は ［＃割り注］正使［＃割り注終わり］ で丸括弧を持たない。
   # XHTML 版は span.warichu の中に （正使） と括弧つきで書く — 括弧は変換器の付加なので落とす。
   s <- gsub(AZ_RE_WARICHU, AZ_RE_1, s, perl = TRUE)
+  # 返り点。テキスト版は ［＃レ］ の注記(記号説明に「［＃…］：返り点」と明記がある)で、
+  # XHTML 版は <small><sub>レ</sub></small> の実文字として出る。
+  # 返り点は字の脇に printed される読みの補助であって本文の文字列ではない。
+  # 対照群 30 篇のうち 3 篇(女大学評論・徳育如何・慶応義塾の記)で G-02 が検出した。
+  s <- gsub("(?s)<small><sub>.*?</sub></small>", "", s, perl = TRUE)
   s <- gsub("(?s)<rp>.*?</rp>", "", s, perl = TRUE)
   s <- gsub("(?s)<rt>.*?</rt>", "", s, perl = TRUE)
   # 外字は XHTML 版では二通りに現れる:

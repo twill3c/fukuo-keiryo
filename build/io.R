@@ -68,3 +68,37 @@ az_write_text <- function(x, path) {
   writeBin(charToRaw(enc2utf8(x)), con)
   invisible(path)
 }
+
+# 対照群(福澤が書いた作品)の読み込みと検査(副作用: ファイル読み込み)。
+# 往復検査(G-01/G-03)と二実装照合(G-02)を全篇でその場で通す。
+az_load_taisho <- function(root = ".") {
+  pins <- az_read_pins(file.path(root, "data", "pins.csv"))
+  tx <- pins[grepl("^text", pins$id) & pins$id != "text1864", , drop = FALSE]
+  works <- list(); sents <- list()
+  for (i in seq_len(nrow(tx))) {
+    cid <- sub("^text", "", tx$id[i])
+    zip_path <- file.path(root, "data", "raw", basename(tx$url[i]))
+    az_verify_pin(pins, tx$id[i], zip_path)
+    parts <- az_txt_split(az_read_text_zip(zip_path))
+    p <- az_txt_parse(parts$body)
+    rt <- identical(az_txt_restore(p), parts$body)
+    xrow <- pins[pins$id == paste0("xhtml", cid), , drop = FALSE]
+    html_path <- file.path(root, "data", "raw", basename(xrow$url[1]))
+    az_verify_pin(pins, xrow$id[1], html_path)
+    cmp <- az_compare_bodies(p$text, az_xhtml_body(az_read_xhtml(html_path)))
+    title <- sub("^対照群 ", "", tx$note[i])
+    s <- az_split_sentences(p$text)
+    tb <- az_register_table(data.frame(cid = cid, title = title, section = i,
+                                       idx = seq_along(s), text = s,
+                                       stringsAsFactors = FALSE))
+    sents[[length(sents) + 1L]] <- tb
+    works[[length(works) + 1L]] <- data.frame(
+      cid = cid, title = title, roundtrip = rt, g02 = cmp$equal,
+      g02_report = if (cmp$equal) "" else cmp$report,
+      body_chars = nchar(p$text), n = sum(tb$kind == "sentence"),
+      kei = sum(tb$register == "敬体"), jou = sum(tb$register == "常体"),
+      bun = sum(tb$register == "文語"), unk = sum(tb$register == "unknown"),
+      stringsAsFactors = FALSE)
+  }
+  list(works = do.call(rbind, works), sent = do.call(rbind, sents))
+}

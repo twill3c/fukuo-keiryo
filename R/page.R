@@ -6,7 +6,8 @@
 suppressPackageStartupMessages(library(glue))
 
 AZ_NAV <- c(index = "概観", bunchou = "文の長さ", shiomi = "敬体の潮目",
-            bunmatsu = "文末辞の地図", houhou = "方法と限界")
+            bunmatsu = "文末辞の地図", taishou = "書いた文と話した文",
+            tokuchou = "特徴語", houhou = "方法と限界")
 
 AZ_REPO <- "https://github.com/twill3c/fukuo-keiryo"
 AZ_APP_MENU <- "https://app-menu-amber.vercel.app"
@@ -134,6 +135,10 @@ az_css <- function() {
     ".shutten a{color:var(--accent)}",
     ".note{background:#f4f3ef;border-left:3px solid var(--accent2);padding:.6rem .9rem;",
     "margin:1rem 0;font-size:.9rem}",
+    "blockquote.quote{margin:1rem 0;padding:.6rem 1rem;border-left:3px solid var(--accent);",
+    "background:#f7f7f4;font-size:.92rem}",
+    "table.keys td{white-space:normal}",
+    "table.keys td:first-child{white-space:nowrap;font-weight:600}",
     "footer{position:fixed;bottom:0;left:0;right:0;background:var(--surface);",
     "border-top:1px solid var(--line);padding:.55rem 1rem;text-align:center;",
     "font-size:.78rem;color:var(--ink2)}",

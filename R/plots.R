@@ -126,3 +126,41 @@ az_plot_register_chapters <- function(d) {
     az_theme() +
     theme(panel.grid.major.y = element_blank())
 }
+
+# 二つの標本(口述 / 書字)の文末辞構成。積み重ねの境目に地の色で隙間を入れる。
+az_plot_register_compare <- function(d) {
+  d$sample <- factor(d$sample, levels = rev(unique(d$sample)))
+  d$register <- factor(d$register, levels = c("敬体", "常体", "文語", "判定不能"))
+  ggplot(d, aes(y = sample, x = share, fill = register)) +
+    geom_col(colour = AZ_SURFACE, linewidth = 0.5, width = 0.55) +
+    scale_fill_manual(values = stats::setNames(AZ_PAL, c("敬体", "常体", "文語", "判定不能"))) +
+    scale_x_continuous(labels = function(v) paste0(v * 100, "%"),
+                       expand = expansion(mult = c(0, 0.01))) +
+    labs(x = "文の割合", y = NULL) +
+    az_theme() + theme(panel.grid.major.y = element_blank())
+}
+
+# 作品ごとの文語率と 95% 信頼区間。福翁自伝を同じ軸に置いて見比べる。
+az_plot_work_bungo <- function(d) {
+  d <- d[order(d$rate), , drop = FALSE]
+  d$title <- factor(d$title, levels = d$title)
+  ggplot(d, aes(y = title, colour = kind)) +
+    geom_linerange(aes(xmin = lo, xmax = hi), linewidth = 1.1, alpha = 0.65) +
+    geom_point(aes(x = rate), size = 2.4) +
+    scale_colour_manual(values = c("書いた" = AZ_PAL[2], "話した(口述)" = AZ_PAL[1])) +
+    scale_x_continuous(labels = function(v) paste0(v * 100, "%"), limits = c(0, 1)) +
+    labs(x = "文語で終わる文の割合(95% 信頼区間)", y = NULL) +
+    az_theme() + theme(panel.grid.major.y = element_blank())
+}
+
+# 口述と書字を分ける文字 2-gram。左右に振り分けた対数尤度比。
+az_plot_keyness <- function(d) {
+  d <- d[order(d$score), , drop = FALSE]
+  d$gram <- factor(d$gram, levels = d$gram)
+  ggplot(d, aes(y = gram, x = score, fill = kind)) +
+    geom_col(width = 0.7) +
+    geom_vline(xintercept = 0, colour = AZ_INK2, linewidth = 0.4) +
+    scale_fill_manual(values = c("口述(福翁自伝)" = AZ_PAL[1], "書字(30 篇)" = AZ_PAL[2])) +
+    labs(x = "対数尤度比(左が書字寄り・右が口述寄り)", y = NULL) +
+    az_theme() + theme(panel.grid.major.y = element_blank())
+}

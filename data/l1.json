@@ -19,6 +19,366 @@
         "url": "https://www.aozora.gr.jp/cards/000296/files/1864_61590.html",
         "sha256": "bae2aa6dd26942a96688733ef5218b1b046e9aa0c81d7673972dd99eb01cd057",
         "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50266",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50266_ruby_69689.zip",
+        "sha256": "d8f89befe88959d519a744bc17141350d69d99f18bd1d795f03450eeff6d5210",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50266",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50266_69734.html",
+        "sha256": "609252e39eaf4af5ec0f25c544f12d81b7a8f9b873536b6cc803bf267c587f13",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47152",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47152_ruby_27924.zip",
+        "sha256": "8079060c125987c15d08ff2454e1b31d946435677fb8480427257fd4b9ac4741",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47152",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47152_27964.html",
+        "sha256": "fd9bca789152478b264c7ad1ce1b355c1ceff0334730c56b1c70790d301203e5",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46890",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46890_ruby_25782.zip",
+        "sha256": "9e963f14afc21f55551b36b9d752a39c24c9e5528e831415d9e38f78688cc469",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46890",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46890_26144.html",
+        "sha256": "cb520c0845783cb1c64e7bbe5ef3c9a33e79c5306238e408e45e532191e4e0ab",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47295",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47295_ruby_28353.zip",
+        "sha256": "d2ea0dab8c735a0cefb19545b9b913c9ea70ba9dd755e0d845d609f017f07181",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47295",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47295_28827.html",
+        "sha256": "6d229141647de779899452c41f4e8a8503891853bad0f7d24ee69ca9eeffd76d",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50297",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50297_ruby_70120.zip",
+        "sha256": "00aea269619de2828b02397e76c870aacd2c20758eb35c654e156146346e19e0",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50297",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50297_70169.html",
+        "sha256": "208d4b4aa12aa6178dab8b8c36da4e47d59020ff2b9df7d9fe1edb9d0682bf47",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text43029",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/43029_ruby_23223.zip",
+        "sha256": "f5bea1fa64097e425562945ca6fe90b9ce58e2d44c7f3e155f461e5b32238877",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml43029",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/43029_23560.html",
+        "sha256": "d52bb36645072121f4bc6ec0ccf3a49a686adb89542f6df710358d14aa723b77",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47061",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47061_ruby_28378.zip",
+        "sha256": "aeaa2fffa2de412163da8a4267550e5f23b5fc75a5ef321a73e7fe5d570a3b54",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47061",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47061_29420.html",
+        "sha256": "eadefe2a29af47ea08efc01eafa6cb827170f3235bc659c51212040f00db1d00",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46684",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46684_ruby_26314.zip",
+        "sha256": "58c2e5116d09b061d8bddf96fe444430e9e73bd0217ace0aba052ce5566f37fe",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46684",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46684_26527.html",
+        "sha256": "8218a4d6bce364526aa097566e7e6142de77518e9163d08ec154b86fc7e9f33e",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47149",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47149_ruby_27921.zip",
+        "sha256": "32598387798c78d876ea19d8c4c607f0d7c1341f91243c3d76487e874a83cc67",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47149",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47149_27961.html",
+        "sha256": "91e45e0add596a1005787ad26f3cf31dd67e9de0b04b1ce0a3028afabba6085f",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47054",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47054_ruby_29646.zip",
+        "sha256": "89055fd7a9c9108edc0cc7e6695af00f003e7a4bc53a749b28729d60491257b5",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47054",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47054_30634.html",
+        "sha256": "a2709e79c4753bdd52eaeee937567fe9db45300f6e71b9930a5ba4dc3d0165a4",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47219",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47219_ruby_33285.zip",
+        "sha256": "7113c2cb77ff5eb392f99d263a0c1bd8a53932d4a5c979c8023e4d092b9973c1",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47219",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47219_34167.html",
+        "sha256": "d73af6affe00b736bff2a24c7987949ec8bed98c978238dbec6debd7f0b76592",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50545",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50545_ruby_36803.zip",
+        "sha256": "ed8de76825b77ca711ecf2941cfa359f63fb9eb8a31fb7d11f58af88139c3e25",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50545",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50545_37054.html",
+        "sha256": "e1c75b760ba1a9bdb49d673eb274486765412b69bdd71eea8114f19b6ee13870",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47030",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47030_ruby_26828.zip",
+        "sha256": "7bff677096aa5af86041046ee304b4d48578bfb0a1cb12da240e9c762c9c4fb9",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47030",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47030_26841.html",
+        "sha256": "451c786b8f727e38475aef871168a13e350f9e5d87b14e0147c90ba118e33f02",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47151",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47151_ruby_27923.zip",
+        "sha256": "ce3cb98646781d7c42008b88e9878771256dbd25afd1be7129697899485b0943",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47151",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47151_27963.html",
+        "sha256": "c87ab8f56aa61496b9fd53c3c44fd1493b37c51218f5746955b13c1c64e478f7",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text49756",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49756_ruby_33301.zip",
+        "sha256": "823260d6a106468d7a6210ce791c09a80382a71992f1db7de4906ce995f5add4",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml49756",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49756_34168.html",
+        "sha256": "1ae7a4665af04e22c50c4e0d363022c8cce50e7ac874cef440b5f70a09fb4e08",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47150",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47150_ruby_27922.zip",
+        "sha256": "14213720a036c56d557aa3f8ca2825129bd763e613d42c586c026401e537b2cf",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47150",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47150_27962.html",
+        "sha256": "f00879f5a7506ee2bde1543c1c1bb61a21c459d11fa9ee4de0e85ef5b10a9ed6",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text49757",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49757_ruby_33300.zip",
+        "sha256": "d83ffeafded59cb1354fca14c929b4c8c05e00411edeca89dbcdd8facd67c03a",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml49757",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49757_34169.html",
+        "sha256": "a3d4e8e08b69dd4a82bf034afc9e09be0de04d7cdb2821b48fb0c816391836da",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50273",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50273_ruby_35109.zip",
+        "sha256": "63c425925a740dc5f7bec6fa095643f146afa3e475681079025d1e0d26b8c918",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50273",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50273_35408.html",
+        "sha256": "4f8974fd710efa8c65cf090daeb779104dfbd54ca05ccbe03adb615402d25e0a",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50268",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50268_ruby_69910.zip",
+        "sha256": "25b8c5505c76d0020352f952a5e937d3ba9d47ae5affeaa76be9642f51a4c68e",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50268",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50268_69963.html",
+        "sha256": "95f7b8502c7c1b5210cbdbebb832ce4b2b9c9f262905b96e0b1b856fd3c9f575",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text49778",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49778_ruby_42045.zip",
+        "sha256": "0cfb0f2b55202400ff16c75d9b720b0b30bd88ec20c19948ab597e428f553609",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml49778",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/49778_42211.html",
+        "sha256": "2261f49d83302c7ecd5f223c41e452105b958d8e5060fa5d49287cc6bd338cc6",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46734",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46734_ruby_25781.zip",
+        "sha256": "3a33d2047d4d4d63dd4ae69ce7ec7b9db366c46cce2d41a86c34ff913e7634f0",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46734",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46734_26143.html",
+        "sha256": "9cf0b77fbb2bb058fed9edbfa0ba4d69301e0983fb6a6a243f3559d8b87cbff8",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50553",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50553_ruby_36804.zip",
+        "sha256": "87a8f091d42025bcd6c3d201091e52644e166d30698ed8951ef024e57f6d5cdc",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50553",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50553_37053.html",
+        "sha256": "8733e3a05f01953642933abbb567b3880dceec72830dcd47b19bb75074223929",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text43064",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/43064_ruby_24472.zip",
+        "sha256": "250d26b5d327e3c14760c76d36651ed56aa56e71bbffea09606baa00eb62967b",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml43064",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/43064_24679.html",
+        "sha256": "61f20da3752a4f9b70f2bc82112999a81fc2794487f1e6964e2a19a4a840e885",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text47293",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47293_ruby_33286.zip",
+        "sha256": "c403f25e0332e81b01c4742981ef73a7b8b7ac5bad46ae62a3fb147c90a2be16",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml47293",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/47293_34170.html",
+        "sha256": "9ce762068e58cf3ce5a0a665c476dc4c0cf5ec435f0ec20318330d0a09554f5f",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text45664",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/45664_ruby_24519.zip",
+        "sha256": "8f65c3d08a6cb53119f816b6406d33f4edf6a61f73b800eeb9854b43bb96b8c3",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml45664",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/45664_24680.html",
+        "sha256": "33987c1f9699076897bfbc7d2f26fe1209be9328cb0e58933cfbcd2a468c2f8c",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46686",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46686_ruby_24922.zip",
+        "sha256": "fa40afc8bab7f2d3109afd1e503317654f1ec046dd8e334dc9440566d4ad3570",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46686",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46686_25533.html",
+        "sha256": "99fef75e347fe3259eb6228823f5570446acb51d552f26371189e0a235196dee",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46826",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46826_ruby_24770.zip",
+        "sha256": "2b12c3b9d8bfe88db0ca76d277e40fb0145752164273c50df59648cca1348caf",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46826",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46826_24771.html",
+        "sha256": "8da2fc4b98523fb252608953f85bf20cf0d1a96c4c50363df8c2b243441e8e02",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text46685",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46685_ruby_24921.zip",
+        "sha256": "6ab3a2d8db378da72f162fa859ba5737baa9d3921208d276a5d11617a0c28921",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml46685",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/46685_25534.html",
+        "sha256": "bcf2137ad287ceadd4d046ddcb2aaefa66cf39063d10183f5be39d1a7a4898a8",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50269",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50269_ruby_72258.zip",
+        "sha256": "87471913f088ae45e2e7eac4309ca8fedf806de7b1841b5c1746c649a39ff6ac",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50269",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50269_72306.html",
+        "sha256": "c85c0565c4702cc72f45bba7feeba6f5c16cda817330bd2def2f637f23a7e3b8",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "text50307",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50307_ruby_35111.zip",
+        "sha256": "2565933fd2564bfd3112a9674f6e6baaa57cffafcf84aeaa6c18b5a99d8af8a0",
+        "fetched_at": "2026-08-26"
+      },
+      {
+        "id": "xhtml50307",
+        "url": "https://www.aozora.gr.jp/cards/000296/files/50307_35381.html",
+        "sha256": "b231e92bd11c39a9515df5655de91cbb5763114ebc13797e023238b1f9102420",
+        "fetched_at": "2026-08-26"
       }
     ],
     "body_chars": 210575,
