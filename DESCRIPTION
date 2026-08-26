@@ -19,8 +19,6 @@ Imports:
     jsonlite,
     svglite,
     digest,
-    changepoint,
-    boot,
     ca
 Suggests:
     testthat

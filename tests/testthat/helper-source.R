@@ -37,3 +37,18 @@ fixture_registers <- function() {
   }
   .cache$reg
 }
+
+# L3: 節ごとの (文数 n, 敬体文数 k) の系列。本文のみ・会話込み。
+fixture_series <- function() {
+  if (is.null(.cache$series)) {
+    tb <- fixture_registers()
+    x <- tb[tb$part == "body" & tb$kind == "sentence", , drop = FALSE]
+    secs <- sort(unique(x$section))
+    .cache$series <- list(
+      section = secs,
+      n = vapply(secs, function(s) sum(x$section == s), integer(1)),
+      k = vapply(secs, function(s) sum(x$section == s & x$register == "敬体"), integer(1))
+    )
+  }
+  .cache$series
+}
