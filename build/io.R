@@ -54,3 +54,17 @@ az_read_text_zip <- function(zip_path, member = NULL) {
 }
 
 az_read_xhtml <- function(path) az_read_cp932(path)
+
+# 作図の書き出し(副作用)。svglite は同じ入力から同じバイト列を出す(G-04)。
+az_save_svg <- function(p, path, width = 7, height = 4.2) {
+  ggplot2::ggsave(path, p, device = svglite::svglite, width = width, height = height,
+                  units = "in", bg = "#fcfcfb")
+  invisible(path)
+}
+
+az_write_text <- function(x, path) {
+  con <- file(path, open = "wb")
+  on.exit(close(con), add = TRUE)
+  writeBin(charToRaw(enc2utf8(x)), con)
+  invisible(path)
+}
