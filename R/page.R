@@ -11,8 +11,8 @@ AZ_NAV <- c(index = "概観", bunchou = "文の長さ", shiomi = "敬体の潮�
 
 AZ_REPO <- "https://github.com/twill3c/fukuo-keiryo"
 AZ_APP_MENU <- "https://app-menu-amber.vercel.app"
-AZ_ARUKIKATA <- paste0(AZ_REPO, "/blob/main/README.md")
-AZ_SEKKEIZU <- paste0(AZ_REPO, "/blob/main/SPEC.md")
+AZ_ARUKIKATA <- "https://claude.ai/code/artifact/01cce047-cfef-4ded-b3d8-54170336e43c"
+AZ_SEKKEIZU <- "https://claude.ai/code/artifact/0734c9cf-0431-4d7f-afdc-0467665a5d63"
 
 AZ_SPEECH_LABEL <- c(include = "会話込み", exclude = "会話除外")
 
