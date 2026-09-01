@@ -73,7 +73,8 @@ az_shutten <- function() {
 az_footer <- function() {
   paste0(
     "<footer><!-- fleet: fixed footer -->",
-    '<a href="', AZ_REPO, '/blob/main/LICENSE">MIT License © 2026 坂田哲朗</a>',
+    # 著作権表示はリンクの文言に含めない。MIT License の直後の地の文にする(規約)。
+    '<a href="', AZ_REPO, '/blob/main/LICENSE">MIT License</a> © 2026 坂田哲朗',
     '<span class="sep">・</span><a href="', AZ_REPO, '">GitHub</a>',
     '<span class="sep">・</span><a href="', AZ_ARUKIKATA, '">福翁計量の読み方</a>',
     '<span class="sep">・</span><a href="', AZ_SEKKEIZU, '">設計図</a>',
